@@ -1,0 +1,124 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 style="color:yellow" > My portfolio</h1>
+            
+        </nav>
+        
+    </header>
+    <main>
+        <section id="about">
+            <h1 style="color:red">About Me :</h1>
+          <h1 style="color:yellow">Hi bro's</h1>
+            <h1 style="color:white">WELCOME TO MY PORTFOLIO</h1>
+            <p style="color:silver">• I Am Aravinth. I Am Studying Vidyasagar College of arts and science</p>
+            <p style="color:silver"> 
+            </
+            <p style="color:silver"> • From: Udumalpet </p>
+            <p style="color:silver"> </p>
+            <p style="color:silver"> • MyDepartment: Bachleor of Computer Application</p>
+            
+        </section>
+       
+        <section id="skills">
+            <h1 style="color:red">Skills :</h1>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h1 style="color:red">Contact:</h1>
+            <p style="color:white">Get in touch with me:</p>
+            <form>
+                <h3 style="color:red">Name: <input type="text" name="name" placeholder="Name" ></h3>
+                <h3 style="color:red"> Email-id:<input type="email" name="email" placeholder="Email"></h3>
+                <h3 style="color:red">Message me:<textarea name="message" placeholder="Message"></textarea></h3>
+                <button  style="color:green">Send</button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+   background-color:pink ;
+    color:white;
+    position:relative;
+    
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius:1%;
+    
+   
+}
+
+nav ul {
+    list-style:none ;
+    margin: 40px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-round;
+    
+}
+
+nav li {
+    margin-right: 200px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items:left ;
+    padding: 2em;
+    
+}
+
+section {
+    background-color:blue;
+    padding:100px;
+    margin-bottom: 200px;
+    box-shadow: black  5px 5px 10px 10px;
+    border-radius:5%;
+   
+    
+    
+}
+
+h1 {
+    margin-top: 0;
+}
+
+ 
+document.querySelector('button').addEventListener('click', (e) => {
+    e.preventDefault();
+    const name = document.querySelector('input[name="name"]').value;
+    const email = document.querySelector('input[na = document.querySelector('textarea[name="message"]').value;
+    console.log(`Name: ${ name}`), Message: ${message}`);
+});
+</style>
+
+
